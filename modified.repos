@@ -1,0 +1,17 @@
+repositories:
+  genpy:
+    type: git
+    url: https://github.com/ros-o/genpy.git
+    version: obese-devel
+  robot_state_publisher:
+    type: git
+    url: https://github.com/isys-vision/robot_state_publisher.git
+    version: mikado
+  ros_comm:
+    type: git
+    url: https://github.com/cjue/ros_comm.git
+    version: mikado
+  rosbag_snapshot:
+    type: git
+    url: https://github.com/isys-vision/rosbag_snapshot.git
+    version: mikado
