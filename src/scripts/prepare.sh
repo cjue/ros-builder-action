@@ -73,5 +73,6 @@ ici_timed "Configure ~/.sbuildrc" configure_sbuildrc
 
 ici_cmd cp "$SRC_PATH/README.md.in" "$DEBS_PATH"
 
-# Add user to group sbuild
+# Add user to group sbuild (create the group if the sbuild package didn't)
+ici_asroot bash -c 'getent group sbuild >/dev/null || groupadd sbuild'
 ici_asroot usermod -a -G sbuild "$USER"
